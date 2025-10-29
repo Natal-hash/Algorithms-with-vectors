@@ -8,7 +8,7 @@ int main() {
    setlocale(LC_ALL,"ru");
     
    //Сортировка
-    std::vector<int> vec{5, 0, 8, -8, 50, 5, 7, 1, 0, -5, 10};
+    std::vector<int> vec{5, 0, 8, -8, 50, 5, 7, 1, 0, -5, 0, 10};
 
     std::sort(vec.begin(), vec.end());
 
